@@ -4,14 +4,17 @@ const PRODUCT_PRICES = new Map([
   ['Mango-Melon 5L', 2150],
   ['Pineapple-Mint 5L', 2150],
   ['Sweet-Ginger 5L', 1550],
+  ['Steazy Lemonade 5L', 1550],
   ['Sweet-Ginger 500ml', 170],
   ['Mango-Melon 500ml', 240],
   ['Pineapple-Mint 500ml', 240],
   ['Apple-Punch 500ml', 240],
+  ['Steazy Lemonade 500ml', 170],
   ['Sweet-Ginger 250ml', 130],
   ['Mango-Melon 250ml', 130],
   ['Pineapple-Mint 250ml', 130],
   ['Apple-Punch 250ml', 130],
+  ['Steazy Lemonade 250ml', 130],
 ]);
 
 const productInput = document.getElementById('product');
