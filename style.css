@@ -682,7 +682,7 @@ main {
   background-position: center center;
   background-repeat: no-repeat;
   opacity: 0;
-  animation: slideshow 50s infinite;
+  animation: slideshow 45s infinite;
 }
 
 @media (min-width: 769px) {
@@ -792,7 +792,6 @@ main {
 .slide:nth-child(7) { animation-delay: 30s; }
 .slide:nth-child(8) { animation-delay: 35s; }
 .slide:nth-child(9) { animation-delay: 40s; }
-.slide:nth-child(10) { animation-delay: 45s; }
 
 /* Fade Animation */
 @keyframes slideshow {
